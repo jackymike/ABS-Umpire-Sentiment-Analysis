@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+checkpoints/
+umpire_sentiment.csv
+compound_score_distributions.png
